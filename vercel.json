@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/projects/:name",
+      "destination": "/index.html"
+    }
+  ]
+}
